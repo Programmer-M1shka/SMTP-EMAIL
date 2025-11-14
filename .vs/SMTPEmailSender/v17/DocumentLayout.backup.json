@@ -1,0 +1,62 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Frozena\\Desktop\\SMTP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DC6D6DF6-C041-488F-91C5-60D3CDD9F280}|SMTPEmailSender\\SMTPEmailSender.csproj|c:\\users\\frozena\\desktop\\smtp\\smtpemailsender\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC6D6DF6-C041-488F-91C5-60D3CDD9F280}|SMTPEmailSender\\SMTPEmailSender.csproj|solutionrelative:smtpemailsender\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC6D6DF6-C041-488F-91C5-60D3CDD9F280}|SMTPEmailSender\\SMTPEmailSender.csproj|c:\\users\\frozena\\desktop\\smtp\\smtpemailsender\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC6D6DF6-C041-488F-91C5-60D3CDD9F280}|SMTPEmailSender\\SMTPEmailSender.csproj|solutionrelative:smtpemailsender\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "C:\\Users\\Frozena\\Desktop\\SMTP\\SMTPEmailSender\\Services\\EmailService.cs",
+              "RelativeDocumentMoniker": "SMTPEmailSender\\Services\\EmailService.cs",
+              "ToolTip": "C:\\Users\\Frozena\\Desktop\\SMTP\\SMTPEmailSender\\Services\\EmailService.cs",
+              "RelativeToolTip": "SMTPEmailSender\\Services\\EmailService.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T07:36:02.331Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Frozena\\Desktop\\SMTP\\SMTPEmailSender\\Program.cs",
+              "RelativeDocumentMoniker": "SMTPEmailSender\\Program.cs",
+              "ToolTip": "C:\\Users\\Frozena\\Desktop\\SMTP\\SMTPEmailSender\\Program.cs",
+              "RelativeToolTip": "SMTPEmailSender\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T07:35:55.437Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
